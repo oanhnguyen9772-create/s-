@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="vi" class="light">
 <head>
@@ -963,9 +964,9 @@
                     "mở đầu thời kì độc lập, tự chủ lâu dài cho dân tộc.",
                     "đập tan âm mưu thủ tiêu văn hóa Đại Việt của Trung Quốc."
                 ],
-                correctIndex: 2,
-                explanation: "Khởi nghĩa Lam Sơn thắng lợi đã quét sạch quân Minh, khôi phục nền độc lập và mở ra thời kì phát triển mới của đất nước (thời Lê sơ). Lưu ý: Ý A sai vì Bạch Đằng 938 mới kết thúc ngàn năm Bắc thuộc.",
-                keyword: "KN Lam Sơn thắng lợi → Mở đầu thời kì độc lập, tự chủ lâu dài (thời Lê sơ)"
+                correctIndex: 3,
+                explanation: "Khởi nghĩa Lam Sơn thắng lợi đã đập tan âm mưu thủ tiêu văn hóa Đại Việt và chính sách đồng hóa tàn bạo của nhà Minh (1407–1427). Ý 'mở đầu thời kì độc lập, tự chủ lâu dài cho dân tộc' là ý nghĩa của chiến thắng Bạch Đằng năm 938 (Ngô Quyền).",
+                keyword: "KN Lam Sơn thắng lợi → Đập tan âm mưu thủ tiêu văn hóa Đại Việt"
             },
             {
                 id: "b8_c9",
@@ -1355,17 +1356,6 @@
             } else {
                 const subs = q.displaySubQuestions || q.subQuestions;
                 return subs.every((sub, idx) => ans[idx] === sub.answer);
-            }
-        }
-
-        function isQuestionCorrect(q) {
-            const ans = state.userAnswers[q.id];
-            if (!isQuestionAnswered(q)) return false;
-
-            if (q.type === 'mcq') {
-                return q.displayOptions[ans]?.isCorrect === true;
-            } else {
-                return q.subQuestions.every((sub, idx) => ans[idx] === sub.answer);
             }
         }
 
@@ -1893,3 +1883,4 @@
     </script>
 </body>
 </html>
+```
